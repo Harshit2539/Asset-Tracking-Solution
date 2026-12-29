@@ -1,17 +1,43 @@
-<<<<<<< HEAD
-# Asset-Tracking-Solution
-BSES Asset Tracing Solution: A React-based web app for seamless asset tracking in BSES. Integrates with inventory &amp; equipment systems for real-time monitoring, search, &amp; reports. Features secure user management, registration, &amp; RBAC for admins, managers, &amp; users. Responsive UI with Redux for scalable ops. Enhances accountability &amp; efficiency.
-=======
-# React + Vite
+# Asset Tracking Solution
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An admin interface for tracking field assets at an electricity distribution company.
 
-Currently, two official plugins are available:
+> This repository contains the frontend. Screens use sample data and are not connected to an API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Screens
 
-## Expanding the ESLint configuration
+- Sign in and password recovery
+- Dashboard
+- User list, user creation and user changes
+- SDO, Lineman, ETG and CES views
+- CES audit
+- Reports
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> bfaf4a1 (Initial commit)
+## Tech stack
+
+React, Vite, Tailwind CSS, React Router, Lucide and React Icons
+
+## Setup
+
+```bash
+git clone https://github.com/Harshit2539/Asset-Tracking-Solution.git
+cd Asset-Tracking-Solution
+npm ci
+npm run dev
+```
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Build for production into `dist/` |
+| `npm run lint` | Run ESLint |
+
+## Project structure
+
+```text
+src/
+├── components/   Header, sidebar and shared layout
+├── layout/       Layout wrapped around the signed-in pages
+├── pages/        One file per screen
+└── App.jsx       Routes
+```
